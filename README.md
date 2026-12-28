@@ -1,13 +1,13 @@
-<p align="center"><img src="icono.png" width="160" alt="Icono de Nuvora Studio"></p>
-<h1 align="center">Nuvora Studio</h1>
+<p align="center"><img src="icono.png" width="160" alt="Icono de ISOHARK STUDIO"></p>
+<h1 align="center">ISOHARK STUDIO</h1>
 <p align="center"><b>Editar vídeo bien no debería costarte una suscripción.</b><br>Editor de vídeo y fotos con inteligencia artificial para Windows, completamente gratis.</p>
-<p align="center"><b><a href="https://github.com/PetofeMigas/nuvora-studio/releases/latest">Descargar gratis para Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/PetofeMigas/isohark-studio/releases/latest">Descargar gratis para Windows</a></b></p>
 
 ## Por qué existe
 
 Editores como CapCut han acercado la edición a todo el mundo, pero cada vez más funciones piden una suscripción. Muchas veces te enteras al final, cuando ya has montado el vídeo y toca exportarlo.
 
-Nuvora Studio nace para que eso no pase. Reúne en un solo programa las herramientas que hacen falta para editar en serio, incluidas las de inteligencia artificial, y las da todas desde el primer día:
+ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herramientas que hacen falta para editar en serio, incluidas las de inteligencia artificial, y las da todas desde el primer día:
 
 - **Todo incluido.** No hay versión de pago ni funciones bloqueadas.
 - **Sin marcas de agua, sin anuncios y sin crear una cuenta.**
@@ -37,7 +37,7 @@ Nuvora Studio nace para que eso no pase. Reúne en un solo programa las herramie
 
 ## Instalar
 
-1. Descarga el archivo `Nuvora-Studio-…-Setup.exe` desde [la última versión](https://github.com/PetofeMigas/nuvora-studio/releases/latest). Lo lleva todo dentro.
+1. Descarga el archivo `ISOHARK-STUDIO-…-Setup.exe` desde [la última versión](https://github.com/PetofeMigas/isohark-studio/releases/latest). Lo lleva todo dentro.
 2. Ábrelo. Windows puede avisar de que no conoce al editor, porque el instalador todavía no tiene un certificado de firma. Si lo has descargado de esta página, pulsa **Más información** y **Ejecutar de todas formas**.
 3. Las versiones siguientes te avisarán dentro de la app.
 
@@ -47,8 +47,8 @@ Necesitas Windows 10 (1803) o posterior, de 64 bits, y unos 1200 MB libres. No h
 
 Este proyecto crece con lo que pide la gente que lo usa.
 
-- **¿Echas algo en falta o tienes una duda?** Escríbelo en [Comentarios](https://github.com/PetofeMigas/nuvora-studio/discussions).
-- **¿Algo no funciona?** Cuéntalo en [Fallos](https://github.com/PetofeMigas/nuvora-studio/issues): qué hacías, qué ha pasado y qué tarjeta gráfica tienes.
+- **¿Echas algo en falta o tienes una duda?** Escríbelo en [Comentarios](https://github.com/PetofeMigas/isohark-studio/discussions).
+- **¿Algo no funciona?** Cuéntalo en [Fallos](https://github.com/PetofeMigas/isohark-studio/issues): qué hacías, qué ha pasado y qué tarjeta gráfica tienes.
 
 Y si te sirve, compártelo con alguien que esté pagando por editar.
 
@@ -56,8 +56,8 @@ Y si te sirve, compártelo con alguien que esté pagando por editar.
 
 Hecho por Petofe Migas. © 2026 Petofe Migas. Todos los derechos reservados.
 
-Nuvora Studio es gratis, pero no es de código abierto. No se permite venderlo, modificarlo ni volver a publicarlo con otro nombre. Los términos completos se muestran al instalarlo.
+ISOHARK STUDIO es gratis, pero no es de código abierto. No se permite venderlo, modificarlo ni volver a publicarlo con otro nombre. Los términos completos se muestran al instalarlo.
 
 Incluye piezas de otras personas con su propia licencia, reunidas en `LICENCIAS.txt` dentro de la carpeta de instalación. FFmpeg y espeak-ng son programas aparte con licencia GPL versión 3. Su código fuente está en [FFmpeg](https://ffmpeg.org/releases/) y [espeak-ng](https://github.com/espeak-ng/espeak-ng).
 
-CapCut es una marca de su propietario. Nuvora Studio es un proyecto independiente, sin relación con esa empresa.
+CapCut es una marca de su propietario. ISOHARK STUDIO es un proyecto independiente, sin relación con esa empresa.
