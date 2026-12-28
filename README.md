@@ -11,7 +11,7 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 
 - **Todo incluido.** No hay versión de pago ni funciones bloqueadas.
 - **Sin marcas de agua, sin anuncios y sin crear una cuenta.**
-- **Tus vídeos se quedan contigo**, en tu ordenador o en tu móvil. La IA también trabaja en tu equipo, sin subir nada y sin internet.
+- **Tus vídeos se quedan contigo**, en tu ordenador o en tu móvil. La IA también trabaja en tu equipo y no sube nada.
 - **Con actualizaciones gratis.** La app avisa cuando hay una versión nueva y se actualiza con un botón, sin perder tus proyectos.
 
 ## Qué puedes hacer
@@ -37,13 +37,21 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 
 ## Android: móviles y tablets
 
-La misma app, con mandos hechos para los dedos: línea de tiempo que se mueve con un dedo, zoom con dos, textos, efectos, transiciones, filtros, música, velocidad, color y exportación a la galería.
+La misma app, con mandos hechos para los dedos: línea de tiempo que se mueve con un dedo, zoom con dos, textos, efectos, transiciones, filtros, música, velocidad, color y exportación a la galería. **Y las mismas funciones con inteligencia artificial que en Windows.**
 
 1. Descarga desde el móvil el archivo `ISOHARK-STUDIO-…-Android.apk` de [la última versión](https://github.com/PetofeMigas/isohark-studio/releases/latest).
 2. Ábrelo. Android pedirá permiso para instalar apps desde el navegador: es lo normal con las que no vienen de Google Play. En algunos Samsung hay que desactivar antes **Bloqueador automático** (Ajustes, Seguridad y privacidad); vuelve a activarlo cuando termines.
 3. Al abrir la app verás si hay una versión nueva, qué trae, y eliges si actualizar.
 
-Necesitas Android 10 o posterior y un procesador ARM de 64 bits, como el de casi todos los móviles actuales. Es la primera versión para Android: **las funciones con inteligencia artificial todavía son solo de Windows** y se irán añadiendo.
+Necesitas Android 10 o posterior y un procesador ARM de 64 bits, como el de casi todos los móviles actuales.
+
+**Cómo funciona la IA en el móvil:**
+- La primera vez que usas una función, la app descarga lo que necesita. Te dice antes cuánto ocupa: como mucho, unos 190 MB. Después esa función va sin internet. Mejor con wifi.
+- Todo se calcula en tu móvil, y tus vídeos no salen de él. La app comprueba si la gráfica del móvil va más rápida y da el mismo resultado; si no, usa el procesador.
+- Las fotos, las voces y los subtítulos tardan segundos. Los vídeos tardan bastante más que en un ordenador: prueba primero con un trozo corto.
+- Si a un móvil no le llega la memoria para una función, la app te avisa antes de empezar.
+
+De momento, la única herramienta que no está en Android es Estabilizar.
 
 ## Windows
 
