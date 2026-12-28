@@ -5,7 +5,7 @@
 
 ## Por qué existe
 
-Editores como CapCut han acercado la edición a todo el mundo, pero cada vez más funciones piden una suscripción. Muchas veces te enteras al final, cuando ya has montado el vídeo y toca exportarlo.
+Ya sabes de qué aplicaciones hablamos: el editor que casi todo el mundo lleva en el móvil, donde cada vez más funciones piden una suscripción, y los programas profesionales que hay que pagar para poder usarlos. Muchas veces te enteras al final, cuando ya has montado el vídeo y toca exportarlo.
 
 ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herramientas que hacen falta para editar en serio, incluidas las de inteligencia artificial, y las da todas desde el primer día:
 
@@ -73,5 +73,3 @@ Incluye piezas de otras personas con su propia licencia, reunidas en `LICENCIAS.
 En Windows, FFmpeg y el lector de textos con espeak-ng se distribuyen como herramientas externas independientes bajo la licencia GPL versión 3, con su texto completo en `GPL-3.0.txt`. ISOHARK STUDIO las ejecuta como programas aparte y no contiene su código. En Android, FFmpeg va con licencia LGPL versión 2.1 y no hay espeak-ng.
 
 Código fuente de las versiones incluidas: [FFmpeg 9.1](https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz) (Windows), [FFmpeg 9.0](https://ffmpeg.org/releases/ffmpeg-9.0.tar.xz) (Android), [espeak-ng 1.52.0](https://github.com/csukuangfj/espeak-ng/archive/ed530aa113046142eb5115cf2fc9157854d0ffe1.zip) y [sherpa-onnx 1.13.8](https://github.com/k2-fsa/sherpa-onnx/archive/refs/tags/v1.13.8.tar.gz).
-
-CapCut es una marca de su propietario. ISOHARK STUDIO es un proyecto independiente, sin relación con esa empresa.
