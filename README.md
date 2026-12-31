@@ -18,6 +18,8 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 
 ### Con inteligencia artificial
 - **Edición automática:** le das un vídeo, aunque dure una hora, y le dices qué quieres: un gameplay con los mejores momentos, un TikTok, un tráiler, un anuncio… Elige las partes, las monta y añade música, textos y efectos. Después puedes cambiar lo que quieras.
+- **Editar por texto:** la app escribe lo que se dice en el vídeo; borras una palabra o una frase y ese trozo desaparece, con su imagen y su sonido.
+- **Doblaje:** traduce lo que se dice y lo lee una voz en otro idioma, a su tiempo. Entre español, inglés, portugués, francés, italiano y alemán.
 - **Máscara magnética:** haces clic en una persona u objeto y lo sigue por todo el vídeo.
 - **Subtítulos automáticos**, con estilos animados.
 - **Voces** que leen tu texto y limpieza de ruido.
@@ -66,7 +68,7 @@ Necesitas Windows 10 (1803) o posterior, de 64 bits, y unos 1200 MB libres. No h
 Este proyecto crece con lo que pide la gente que lo usa.
 
 - **¿Echas algo en falta o tienes una duda?** Escríbelo en [Comentarios](https://github.com/PetofeMigas/isohark-studio/discussions).
-- **¿Algo no funciona?** Cuéntalo en [Fallos](https://github.com/PetofeMigas/isohark-studio/issues): qué hacías, qué ha pasado y qué tarjeta gráfica tienes.
+- **¿Algo no funciona?** Cuéntalo en [Fallos](https://github.com/PetofeMigas/isohark-studio/issues): qué hacías, qué ha pasado y qué tarjeta gráfica tienes. También puedes hacerlo desde la app, con el botón «Fallos e ideas» de la pantalla de inicio.
 
 Y si te sirve, compártelo con alguien que esté pagando por editar.
 
