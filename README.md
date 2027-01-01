@@ -27,7 +27,8 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 
 ### Edición
 - Línea de tiempo con varias pistas, clips compuestos, varias cámaras y curvas de velocidad.
-- 79 transiciones, 75 efectos, 42 filtros y 48 estilos de texto.
+- **148 efectos de cara:** gafas, gorros, bigotes, barbas, maquillaje, máscaras y deformaciones que siguen a la persona. Si salen varias, eliges quién los lleva con un clic.
+- 116 transiciones, 155 efectos (también de cine y de color), 97 filtros y 48 estilos de texto.
 - 30 visualizadores de música que se mueven con el sonido.
 - Corrección de color y vídeo LOG de iPhone, Sony, Canon, Panasonic, Fujifilm, Nikon, DJI y ARRI.
 - Fotos con marcos, collages y recortes.
