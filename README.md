@@ -32,8 +32,10 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 - Corrección de color y vídeo LOG de iPhone, Sony, Canon, Panasonic, Fujifilm, Nikon, DJI y ARRI.
 - Fotos con marcos, collages y recortes.
 - Tus propias fuentes, presets y LUT.
+- Atajos de teclado a tu gusto: los de la app, unos parecidos a los de otros editores o los que tú elijas.
 
 ### Exportar
+- A la carpeta que elijas, con tus ajustes de siempre ya puestos.
 - Hasta 4K en MP4 (H.264, H.265 y AV1), ProRes, WebM con transparencia, GIF, MP3 y WAV.
 - Preparado para acelerar con tarjetas AMD, NVIDIA e Intel. Si no tienes una compatible, usa el procesador.
 
