@@ -30,6 +30,12 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 
 ### Edición
 - Línea de tiempo con varias pistas, clips compuestos, varias cámaras y curvas de velocidad.
+- **Cada efecto, cuando tú quieras:** una barra debajo del clip marca cuándo empieza y cuándo acaba, también en los de cara y los de luz, y la intensidad puede cambiar con el tiempo.
+- **Visor de clips:** eliges el trozo que te interesa y lo insertas, lo pones encima o sobrescribes con una tecla.
+- **Pistas a tu manera:** nombre, color y 300 iconos propios, o tus letras.
+- **Mezclador** con volumen, lado y medidor en cada pista.
+- Medios en carpetas, con etiquetas de color y favoritos.
+- **Proyectos de otros editores:** se traen y se llevan en XML y FCPXML. Pasan los cortes, los tiempos, las pistas y los textos.
 - **148 efectos de cara:** gafas, gorros, bigotes, barbas, maquillaje, máscaras y deformaciones que siguen a la persona. Si salen varias, eliges quién los lleva con un clic.
 - 116 transiciones, 155 efectos (también de cine y de color), 97 filtros y 48 estilos de texto.
 - 30 visualizadores de música que se mueven con el sonido.
@@ -40,12 +46,15 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 
 ### Exportar
 - A la carpeta que elijas, con tus ajustes de siempre ya puestos.
+- Cola de exportación: varios vídeos seguidos mientras sigues editando.
 - Hasta 4K en MP4 (H.264, H.265 y AV1), ProRes, WebM con transparencia, GIF, MP3 y WAV.
 - Preparado para acelerar con tarjetas AMD, NVIDIA e Intel. Si no tienes una compatible, usa el procesador.
 
 ## Android: móviles y tablets
 
 La misma app, con mandos hechos para los dedos: línea de tiempo que se mueve con un dedo, zoom con dos, textos, efectos, transiciones, filtros, música, velocidad, color y exportación a la galería. **Y las mismas funciones con inteligencia artificial que en Windows.**
+
+**Modo PC para tablets:** con teclado y ratón, la app se ve y se maneja como en un ordenador, con sus atajos y el clic derecho.
 
 1. Descarga desde el móvil el archivo `ISOHARK-STUDIO-…-Android.apk` de [la última versión](https://github.com/PetofeMigas/isohark-studio/releases/latest).
 2. Ábrelo. Android pedirá permiso para instalar apps desde el navegador: es lo normal con las que no vienen de Google Play. En algunos Samsung hay que desactivar antes **Bloqueador automático** (Ajustes, Seguridad y privacidad); vuelve a activarlo cuando termines.
