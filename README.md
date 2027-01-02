@@ -21,6 +21,9 @@ ISOHARK STUDIO nace para que eso no pase. Reúne en un solo programa las herrami
 - **Editar por texto:** la app escribe lo que se dice en el vídeo; borras una palabra o una frase y ese trozo desaparece, con su imagen y su sonido.
 - **Doblaje:** traduce lo que se dice y lo lee una voz en otro idioma, a su tiempo. Entre español, inglés, portugués, francés, italiano y alemán.
 - **Máscara magnética:** haces clic en una persona u objeto y lo sigue por todo el vídeo.
+- **Poner luz a lo ya grabado:** focos que mueves por la imagen e iluminan según la distancia de cada cosa, con sombras y ambientes hechos.
+- **Seguir objetos:** marcas algo y le pegas un texto, un logo o un pixelado que se mueve con ello.
+- **Copiar el estilo de color** de otro vídeo o foto y guardarlo como preset o LUT.
 - **Subtítulos automáticos**, con estilos animados.
 - **Voces** que leen tu texto y limpieza de ruido.
 - **Quitar el fondo**, borrar objetos de fotos, colorear, cámara lenta fluida y mejora de calidad hasta 4K.
